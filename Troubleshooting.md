@@ -11,6 +11,7 @@ Start with the smallest failing section. Keep the submitted file, stored raw con
 | Code appears as visible text | Markup pasted into a Paragraph/Custom HTML block | Use the page's Code editor |
 | Unrecognized block | V1 name or required plugin/Pro feature missing | Check installed block types and use the native V2 name |
 | Attempt Recovery | Saved HTML differs from native serialization | Compare native save output and the raw stored content |
+| Icon-bearing Text/Headline becomes invalid | Missing inner `span.gb-text`, conflicting outer `gb-text`, or changed icon order | Preserve native sibling icon/label wrappers; see [Icon support](https://github.com/wpgaurav/generateblocks-skills/blob/main/skills/generateblocks-layouts/references/block-types.md#icon-support-icon-iconlocation-icononly) |
 | CSS changes disappear after editing | Rule exists in `css` but not `styles` | Repair the editable source and compile matching CSS |
 | Styles exist but do not apply | Wrong generated selector or theme specificity | Match the actual block class and inspect computed properties |
 | Dark/parent state does not work | Incorrect ancestor selector compilation | Inspect generated CSS; use the tested leading `&:is(...)` form where applicable |

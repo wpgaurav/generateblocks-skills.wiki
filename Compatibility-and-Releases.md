@@ -19,6 +19,10 @@ Use the [latest release page](https://github.com/wpgaurav/generateblocks-skills/
 
 Read the target site's actual versions and block registry. A folder name, unchanged schema or successful test on another site is not a compatibility guarantee. The skill packages do not include vendor beta/Pro plugins.
 
+## Changes after the documented release
+
+The current `main` branch corrects an invalid Text-with-icon example and adds native icon fixtures, pattern-source guidance and preflight checks. The suite now has 22 tests. These changes are in the repository and its rebuilt bundles; the already-published v2026.09.18 release assets are unchanged. See [the fix report](https://github.com/wpgaurav/generateblocks-skills/blob/main/reports/text-icon-pattern-fix.md).
+
 ## AI assistant compatibility
 
 The skills are instructions and helpers, not model-specific fine-tunes. Results depend on whether an assistant can read the necessary files, execute approved helpers, inspect the target when needed and follow the task's scope. File upload support is also not equivalent to persistent skill installation.

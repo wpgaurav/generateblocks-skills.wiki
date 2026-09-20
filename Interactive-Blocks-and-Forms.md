@@ -16,6 +16,12 @@ Use native components for behavior the installed plugins support. GenerateBlocks
 
 Without the required Pro feature, choose an explicit native fallback such as core Details or anchor-linked sections. Do not silently replace functioning tabs with a static screenshot or add another builder.
 
+## Text and Headline icons
+
+The editor label Headline can be a V2 `generateblocks/text` variation. Inspect the actual block name before treating an existing pattern as legacy. A native icon-bearing Text block saves its icon in `span.gb-shape` and its nonempty label in a sibling `span.gb-text`; the outer element does not use the plain `gb-text` class. Native serialization normally omits the HTML-sourced `icon` and `content` fields from comment JSON.
+
+Do not flatten these wrappers or reconstruct a local pattern from its rendered appearance. Read inline content or resolve the referenced pattern first, and preserve the shared reference unless a source edit or independent copy was requested. The [corrected native examples](https://github.com/wpgaurav/generateblocks-skills/blob/main/skills/generateblocks-layouts/examples/basic/text-icons.html) cover before/after/icon-only output. Preflight detects the observed wrapper failures; native validation still checks the full pattern.
+
 ## Accordion essentials
 
 A Pro accordion contains items; each item contains a toggle and content. Use the installed editor's saved structure and generated accessibility wiring. Do not guess child CSS class names: a toggle can use `gb-accordion__toggle-{id}`, not `gb-accordion-toggle-{id}`.
