@@ -4,7 +4,7 @@ Build editable WordPress layouts with an AI assistant using GenerateBlocks, Gene
 
 **Start here:** [Getting Started](https://github.com/wpgaurav/generateblocks-skills/wiki/Getting-Started) → [Installation](https://github.com/wpgaurav/generateblocks-skills/wiki/Installation) → [Your First Layout](https://github.com/wpgaurav/generateblocks-skills/wiki/Your-First-Layout).
 
-The current documented release is [v2026.09.18](https://github.com/wpgaurav/generateblocks-skills/releases/tag/v2026.09.18). The [release notes](https://github.com/wpgaurav/generateblocks-skills/releases/tag/v2026.09.18) include all four skills in `.skill` and `.zip` formats, plus checksums.
+The current documented release is [v2026.09.20](https://github.com/wpgaurav/generateblocks-skills/releases/tag/v2026.09.20). The [release notes](https://github.com/wpgaurav/generateblocks-skills/releases/tag/v2026.09.20) include all four skills in `.skill` and `.zip` formats, plus checksums.
 
 ## Choose a workflow
 

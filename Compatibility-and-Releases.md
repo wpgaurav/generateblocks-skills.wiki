@@ -4,9 +4,9 @@ The skills release and the WordPress plugin versions are separate. Updating a sk
 
 ## Current documented release
 
-[GenerateBlocks Skills v2026.09.18](https://github.com/wpgaurav/generateblocks-skills/releases/tag/v2026.09.18) contains all four skills, standalone converter dependencies and matching `.skill`/`.zip` archives. Its eight downloads have a `SHA256SUMS.txt` manifest.
+[GenerateBlocks Skills v2026.09.20](https://github.com/wpgaurav/generateblocks-skills/releases/tag/v2026.09.20) contains all four skills, standalone converter dependencies and matching `.skill`/`.zip` archives. Its eight downloads have a `SHA256SUMS.txt` manifest.
 
-Use the [latest release page](https://github.com/wpgaurav/generateblocks-skills/releases/latest) for available downloads and the [changelog](https://github.com/wpgaurav/generateblocks-skills/blob/main/CHANGELOG.md) for subsequent updates. The wiki was reviewed against v2026.09.18 on September 19, 2026.
+Use the [latest release page](https://github.com/wpgaurav/generateblocks-skills/releases/latest) for available downloads and the [changelog](https://github.com/wpgaurav/generateblocks-skills/blob/main/CHANGELOG.md) for subsequent updates. The handbook originated with v2026.09.18 and its icon/pattern guidance was updated for v2026.09.20 on September 20, 2026.
 
 ## Version evidence
 
@@ -19,9 +19,9 @@ Use the [latest release page](https://github.com/wpgaurav/generateblocks-skills/
 
 Read the target site's actual versions and block registry. A folder name, unchanged schema or successful test on another site is not a compatibility guarantee. The skill packages do not include vendor beta/Pro plugins.
 
-## Changes after the documented release
+## Icon and pattern fix release
 
-The current `main` branch corrects an invalid Text-with-icon example and adds native icon fixtures, pattern-source guidance and preflight checks. The suite now has 22 tests. These changes are in the repository and its rebuilt bundles; the already-published v2026.09.18 release assets are unchanged. See [the fix report](https://github.com/wpgaurav/generateblocks-skills/blob/main/reports/text-icon-pattern-fix.md).
+Release [v2026.09.20](https://github.com/wpgaurav/generateblocks-skills/releases/tag/v2026.09.20) corrects an invalid Text-with-icon example and adds native icon fixtures, pattern-source guidance and preflight checks. The suite has 22 tests. Updated downloads are attached to v2026.09.20; the older v2026.09.18 assets remain unchanged. See [the fix report](https://github.com/wpgaurav/generateblocks-skills/blob/main/reports/text-icon-pattern-fix.md).
 
 ## AI assistant compatibility
 
